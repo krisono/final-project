@@ -1,0 +1,123 @@
+.gallery-page {
+  padding-bottom: 80px;
+
+  .gallery-content {
+    max-width: $hero-container-width;
+    width: 92%;
+    margin: 0 auto;
+    padding-top: 57px;
+  }
+
+  .page-title-block {
+    h1 {
+      font-size: 25px;
+      font-weight: 400;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      color: $site-black;
+      margin: 0;
+    }
+
+    .title-line {
+      width: 215px;
+      height: 2px;
+      background-color: $site-black;
+      margin-top: 8px;
+    }
+  }
+
+  .gallery-grid {
+    margin-top: 27px;
+    display: grid;
+    grid-template-columns: 455px 175px 1fr;
+    grid-template-rows: 175px 285px;
+    gap: 20px;
+  }
+
+  .gallery-tile {
+    position: relative;
+    display: block;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    overflow: hidden;
+    text-decoration: none;
+    cursor: pointer;
+
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      transition: opacity 0.2s ease;
+    }
+
+    &:hover::after {
+      opacity: 0.6;
+    }
+  }
+
+  .gallery-food {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    background-image: url("../images/Gallery/1.png");
+
+    &::after {
+      background-color: rgba($site-yellow, 0.75);
+    }
+  }
+
+  .gallery-concert {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+    background-image: url("../images/Gallery/2.png");
+
+    &::after {
+      background-color: rgba($site-pink, 0.75);
+    }
+  }
+
+  .gallery-speaker {
+    grid-column: 3 / 4;
+    grid-row: 1 / 2;
+    background-image: url("../images/Gallery/3.png");
+
+    &::after {
+      background-color: rgba($site-green, 0.75);
+    }
+  }
+
+  .gallery-balloons {
+    grid-column: 1 / 3;
+    grid-row: 2 / 3;
+    background-image: url("../images/Gallery/4.png");
+
+    &::after {
+      background-color: rgba($site-purple, 0.75);
+    }
+  }
+
+  .gallery-toronto {
+    grid-column: 3 / 4;
+    grid-row: 2 / 3;
+    background-image: url("../images/Gallery/5.png");
+
+    &::after {
+      background-color: rgba($site-torontogreen, 0.75);
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .gallery-page {
+    .gallery-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .gallery-tile {
+      width: 100%;
+      height: 200px;
+    }
+  }
+}

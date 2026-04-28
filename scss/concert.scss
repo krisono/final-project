@@ -1,0 +1,106 @@
+.concert-page {
+  .concert-content {
+    max-width: $hero-container-width;
+    width: 92%;
+    margin: 0 auto;
+    padding-top: 48px;
+    padding-bottom: 70px;
+  }
+
+  .concert-hero {
+    position: relative;
+    width: 100%;
+    height: 370px;
+    background-image: url("../images/Gallery/2.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    overflow: visible;
+  }
+
+  .concert-overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba($site-pink, 0.75);
+  }
+
+  .concert-title {
+    position: absolute;
+    left: 10px;
+    bottom: -12px;
+    margin: 0;
+    color: $site-pink;
+    line-height: 0.8;
+    font-weight: 400;
+    text-shadow: 0 8px 8px rgba(0, 0, 0, 0.25);
+    z-index: 2;
+
+    .gallery-number {
+      font-size: 220px;
+    }
+
+    .gallery-name {
+      font-size: 110px;
+    }
+  }
+
+  .concert-text {
+    margin-top: 20px;
+    display: flex;
+    gap: 60px;
+
+    .paragraph1,
+    .paragraph2 {
+      margin: 0;
+      font:
+        italic normal 300 16px/18px "Gill Sans",
+        "Gill Sans MT",
+        sans-serif;
+      letter-spacing: 1px;
+      color: $site-black;
+    }
+
+    .paragraph1 {
+      width: 470px;
+    }
+
+    .paragraph2 {
+      width: 420px;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .concert-page {
+    .concert-content {
+      padding-top: 35px;
+    }
+
+    .concert-hero {
+      height: 250px;
+    }
+
+    .concert-title {
+      bottom: 5px;
+
+      .gallery-number {
+        font-size: 130px;
+      }
+
+      .gallery-name {
+        font-size: 70px;
+      }
+    }
+
+    .concert-text {
+      margin-top: 20px;
+      flex-direction: column;
+      gap: 20px;
+
+      .paragraph1,
+      .paragraph2 {
+        width: 100%;
+      }
+    }
+  }
+}

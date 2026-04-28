@@ -1,0 +1,100 @@
+.nav-holder {
+  background-color: transparent;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  padding-top: 25px;
+
+  .nav-content {
+    max-width: $hero-container-width;
+    width: 92%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .nav-logo {
+    display: inline-flex;
+    align-items: flex-end;
+    justify-content: center;
+    width: 85px;
+    height: 35px;
+    border: 1.5px solid $site-white;
+    color: $site-white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 400;
+    text-transform: lowercase;
+    padding-bottom: 4px;
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: $spacing-sm;
+
+    a {
+      color: $site-white;
+      text-decoration: none;
+      font-size: 13px;
+      text-transform: lowercase;
+      letter-spacing: 0.5px;
+
+      &:hover,
+      &.active {
+        text-decoration: underline;
+      }
+    }
+
+    .nav-sep {
+      color: $site-pink;
+      font-size: 13px;
+    }
+  }
+
+  &.nav-dark {
+    background-color: $site-white;
+    position: relative;
+    padding-bottom: 0;
+
+    .nav-content {
+      padding-bottom: 18px;
+      border-bottom: 1px solid $site-black;
+    }
+
+    .nav-logo {
+      border-color: $site-black;
+      color: $site-black;
+    }
+
+    .nav-links a {
+      color: $site-black;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-holder {
+    padding-top: 18px;
+
+    .nav-content {
+      flex-direction: column;
+      align-items: center;
+      gap: $spacing-sm;
+    }
+
+    .nav-links {
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    &.nav-dark {
+      .nav-content {
+        padding-bottom: 14px;
+      }
+    }
+  }
+}

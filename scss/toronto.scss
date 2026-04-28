@@ -1,0 +1,13 @@
+.toronto-page {
+  .concert-hero {
+    background-image: url("../images/Gallery/5.png");
+  }
+
+  .concert-overlay {
+    background-color: rgba($site-torontogreen, 0.75);
+  }
+
+  .concert-title {
+    color: $site-torontogreen;
+  }
+}
